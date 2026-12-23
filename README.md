@@ -220,4 +220,6 @@ Through data cleaning, transformation, and visualization, the project enables a 
 - Created derived columns:
   - inactive_3_months_flag to identify inactive users  
   - Encoded variables for ad interaction and subscription conversion  
-- Verified data ranges (age, ratings) and ensured consistency across the dataset.  
+- Verified data ranges (age, ratings) and ensured consistency across the dataset.
+
+**Explore the interactive dashboard:** [Open the interactive dashboard in Google Sheets](https://docs.google.com/spreadsheets/d/1J7rQ1BzEMbAvREyL9dkMrHv3BnRRCvVLvwgzTU7eax4/edit?usp=sharing)
