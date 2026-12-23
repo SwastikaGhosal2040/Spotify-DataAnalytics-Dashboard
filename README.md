@@ -16,6 +16,7 @@ Through data cleaning, transformation, and visualization, the project enables a 
 - **Total Records:** 5000
 - **Source of Data:** [Spotify User Behavior And Pattern (Kaggle)](https://www.kaggle.com/datasets/sahilislam007/spotify-user-behavior-and-pattern)
 - **Raw Dataset:** [Open the raw dataset in Google Sheets](https://docs.google.com/spreadsheets/d/19Kq1lvygQgjLHZTvZ_ljFd-uCXUfY14OyWm0Z6_QiZg/edit?usp=sharing) (contains 50,000 rows)
+- **Cleaned Dataset:** [Open the cleaned dataset in Google Sheets](https://docs.google.com/spreadsheets/d/1urghZMoUbVk8gsyPgKCkzFrn6BS5wq_7pqpkMsFQmrs/edit?usp=sharing) (contains 5,000 rows)
 
  ## Data Dictionary
 
