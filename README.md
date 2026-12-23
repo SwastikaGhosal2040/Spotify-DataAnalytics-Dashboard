@@ -12,8 +12,8 @@ Through data cleaning, transformation, and visualization, the project enables a 
 
 ## File Details
 
-- **Filelink:** `https://docs.google.com/spreadsheets/d/1d2uCdgnSsw2nNGiNuPAhx68zaGCy19bZGtwalYNs9D4/edit?usp=sharing`
-- **Filename:** `spotify_user_behavior_realistic_5000_rows.csv`
+- **File Link:** [Open the dashboard in Google Sheets](https://docs.google.com/spreadsheets/d/1d2uCdgnSsw2nNGiNuPAhx68zaGCy19bZGtwalYNs9D4/edit?usp=sharing)
+- **Filename:** [spotify_user_behavior_realistic_5000_rows.xlsx](./spotify_user_behavior_realistic_5000_rows.xlsx)
 - **Total Records:** 5000
 - **Source of Data:** `spotify_user_behavior_realistic_50000_rows.csv`
 
@@ -208,7 +208,7 @@ Through data cleaning, transformation, and visualization, the project enables a 
 
 ## Dashboard Image
 
-<img width="781" height="313" alt="Spotify_dashboard2" src="https://github.com/user-attachments/assets/2816d709-e2a2-4cf5-88ac-9a9810366a89" />
+![Spotify dashboard](./Spotify_dashboard.png)
 
 ## Data Cleaning Notes
 
