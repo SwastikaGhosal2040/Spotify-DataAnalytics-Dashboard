@@ -13,9 +13,8 @@ Through data cleaning, transformation, and visualization, the project enables a 
 ## File Details
 
 - **File Link:** [Open the dashboard in Google Sheets](https://docs.google.com/spreadsheets/d/1d2uCdgnSsw2nNGiNuPAhx68zaGCy19bZGtwalYNs9D4/edit?usp=sharing)
-- **Filename:** [spotify_user_behavior_realistic_5000_rows.xlsx](./spotify_user_behavior_realistic_5000_rows.xlsx)
 - **Total Records:** 5000
-- **Source of Data:** `spotify_user_behavior_realistic_50000_rows.csv`
+- **Source of Data:** [Spotify User Behavior And Pattern (Kaggle)](https://www.kaggle.com/datasets/sahilislam007/spotify-user-behavior-and-pattern) | [Raw dataset in Google Sheets](https://docs.google.com/spreadsheets/d/19Kq1lvygQgjLHZTvZ_ljFd-uCXUfY14OyWm0Z6_QiZg/edit?usp=sharing)
 
  ## Data Dictionary
 
